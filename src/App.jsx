@@ -201,15 +201,36 @@ function App() {
         </section>
 
         <section className="about" id="contact">
-          <p className="eyebrow">06 — LET'S CONNECT</p>
-          <h2>Let's create something <span>meaningful.</span></h2>
-          <p>Find me on my professional and creative platforms.</p>
-          <div className="social-links">
-            <a href="https://www.linkedin.com/" target="_blank">LinkedIn ↗</a>
-            <a href="https://github.com/" target="_blank">GitHub ↗</a>
-            <a href="https://www.instagram.com/" target="_blank">Instagram ↗</a>
-          </div>
-        </section>
+  <p className="eyebrow">06 — LET'S CONNECT</p>
+  <h2>Let's create something <span>meaningful.</span></h2>
+  <p>Find me on my professional and creative platforms.</p>
+
+  <div className="social-links">
+    <a
+      href="https://www.linkedin.com/in/raghunathpadhy2004/"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      LinkedIn ↗
+    </a>
+
+    <a
+      href="https://github.com/rpadhi11042004-cpu"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      GitHub ↗
+    </a>
+
+    <a
+      href="https://www.instagram.com/raghunath__padhy_/"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      Instagram ↗
+    </a>
+  </div>
+</section>
       </main>
 
       <footer>
